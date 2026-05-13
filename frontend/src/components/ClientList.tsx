@@ -2,7 +2,7 @@ import type { Client } from "../types/client";
 
 interface ClientListProps {
   clients: Client[];
-  onDelete: (clientId: number) => Promise<void>;
+  onDelete: (clientId: number) => void;
   onEdit: (client: Client) => void;
 }
 
